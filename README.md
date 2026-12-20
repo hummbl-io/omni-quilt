@@ -2,7 +2,7 @@
 
 > Visual multi-modal attention and storyboard generator for omni-modal LLMs (Gemini, GPT-4o, Claude 3.5).
 
-[![CI](https://github.com/hummbl-dev/omni-quilt/actions/workflows/ci.yml/badge.svg)](https://github.com/hummbl-dev/omni-quilt/actions/workflows/ci.yml)
+[![CI](https://github.com/hummbl-io/omni-quilt/actions/workflows/ci.yml/badge.svg)](https://github.com/hummbl-io/omni-quilt/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 
@@ -26,7 +26,7 @@ Every draft is audited across four adversarial stakeholder positions:
 ## Installation
 
 ```bash
-pip install git+https://github.com/hummbl-dev/omni-quilt.git
+pip install git+https://github.com/hummbl-io/omni-quilt.git
 ```
 
 Or run directly:
@@ -39,6 +39,16 @@ python -m omni_quilt.cli --help
 ## Quickstart
 
 ### 1. Audit Text or Video Storyboard
+
+Use `omni-quilt audit --literal -- "$text"` for supplied text, including text
+that matches a filename. This mode never tests the input as a path. For a
+trusted file, use `omni-quilt audit --file notes.txt`. An unreadable or missing
+file in that mode returns status 2. With neither flag, existing files still
+take precedence over text. The report can quote the input.
+
+[Report security issues privately](https://github.com/hummbl-io/omni-quilt/security/advisories/new)
+with synthetic text and filenames.
+
 ```bash
 omni-quilt audit "Analyzed 1,200 production outages: 2 bugs caused 80% of downtime."
 ```
