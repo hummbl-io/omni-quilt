@@ -3,7 +3,7 @@
 > Visual multi-modal attention and storyboard generator for omni-modal LLMs (Gemini, GPT-4o, Claude 3.5).
 
 [![CI](https://github.com/hummbl-io/omni-quilt/actions/workflows/ci.yml/badge.svg)](https://github.com/hummbl-io/omni-quilt/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT_OR_Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 
 `omni-quilt` is a fast, zero-dependency library and CLI that audits and stitches video clips, storyboards, and technical content drafts into multi-dimensional attention quilts.
@@ -104,4 +104,4 @@ print(f"Gemini tokens: {budget.gemini_tokens}")
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+Dual-licensed under MIT OR Apache-2.0. See [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
